@@ -1,0 +1,16 @@
+{
+  "$schema": "https://webcasa.dev/schema/webcasa.json",
+  "preset": "nodejs",
+  "port": 3000,
+  "install_command": "npm ci",
+  "build_command": "npm run build",
+  "start_command": "node server.js",
+  "healthcheck_path": "/healthz",
+  "env": [
+    {
+      "key": "APP_TAG",
+      "required": false,
+      "description": "Display tag rendered on the index page"
+    }
+  ]
+}

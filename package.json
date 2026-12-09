@@ -1,0 +1,9 @@
+{
+  "name": "wc-e2e-webcasa-json-fixture",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "echo build-ok",
+    "start": "node server.js"
+  }
+}
